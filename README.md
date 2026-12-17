@@ -51,4 +51,4 @@ Organised loosely around the NIST AI RMF functions (Govern, Map, Measure, Manage
 
 **Stack (as documented here).** Telephony/audio input, Indic ASR with VAD, a front-desk intent and guardrail router, clinic slot/CRM actions, Indic TTS, and WhatsApp confirmation. Specific vendors, models and versions are intentionally not listed in this showcase.
 
-**License.** `SPDX-License-Identifier: MIT` applies to the documentation and diagrams in this repository only. The core CareShield runtime code is private and is not covered by this license. See [LICENSE](LICENSE).
+**License.** `SPDX-License-Identifier: MIT` applies to the documentation and diagrams in this repository only. The core CareShield runtime code is private and is not covered by this license. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

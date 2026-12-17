@@ -2,11 +2,6 @@ MIT License
 
 Copyright (c) 2026 ArchLife-AI
 
-NOTICE: This license applies ONLY to the documentation and diagrams contained
-in this repository (careshield-showcase). The core CareShield runtime source
-code is maintained in a separate private repository, is NOT included here, and
-is NOT licensed under these terms. All rights in that code are reserved.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this documentation and associated files (the "Software"), to deal in the
 Software without restriction, including without limitation the rights to use,
